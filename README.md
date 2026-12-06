@@ -1,5 +1,9 @@
 # The World in One Day — 5 December 2026
 
+[![bounty](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/aldiprayoga830-hash/makefun-news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/aldiprayoga830-hash/makefun-news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
 An entry for the make.fun bounty
 [Sum up 5 December's world news in one image](https://make.fun/bounty/news-image-20261205).
 
@@ -35,3 +39,6 @@ gate's limits (1 MiB, 1024×1024 px). Regenerate the poster with:
 ```sh
 python3 make_image.py
 ```
+
+Built for make.fun — the badges above track this entry's live rank and
+reward on the bounty board.
